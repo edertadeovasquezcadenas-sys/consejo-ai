@@ -1,0 +1,2 @@
+# consejo-ai
+ai free
